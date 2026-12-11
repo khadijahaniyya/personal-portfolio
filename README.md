@@ -1,6 +1,10 @@
 # Personal Portfolio Website
 
-A responsive portfolio starter built with Next.js, React, and CSS. It includes a home/intro section, about and skills, project cards, experience and education, a contact section, mobile navigation, and a light/dark theme switch.
+A responsive portfolio built with Next.js, React, and CSS. It presents Khadija Haniyya's profile, skills, project, education, and contact links, with mobile navigation and a light/dark theme switch.
+
+## Live website
+
+https://personal-portfolio-beryl-three-66.vercel.app
 
 ## Run locally
 
@@ -16,11 +20,3 @@ The site has been personalized with the name, school, course, graduation year, a
 ## Contact form note
 
 The form checks required fields in the browser and displays a local confirmation. It does not send or store messages. The LinkedIn link is the working contact route. Connect a form provider or your own server endpoint before using the form to receive messages.
-
-## Deploy to Vercel
-
-Push this folder to a GitHub repository, import that repository in Vercel, and deploy using the default Next.js settings. Add your deployed URL to this README after deployment. Deployment requires your GitHub and Vercel accounts; this project has not been published from this workspace.
-
-## Stack
-
-Next.js · React · JavaScript · CSS · Lucide React · Git/GitHub · Vercel
